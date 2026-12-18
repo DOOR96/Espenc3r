@@ -1,2 +1,8 @@
-- 👋 Hi, I’m @Espenc3r
-- 👀  I really like web design, I use structured languages ​​like HTML and CSS and programming languages ​​like Python at a Basic level, I have an intermediate level of SQL.
+Cybersecurity | SOC Operations | Vulnerability Management
+Security Monitoring · Threat Intelligence · Network Reconnaissance · Security Automation
+Cybersecurity Enthusiast
+
+Focused on security operations, threat detection, vulnerability assessment and continuous learning.
+SOC Analyst
+Blue Team
+CTF Labs
